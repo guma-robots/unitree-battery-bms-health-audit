@@ -1,0 +1,9 @@
+{
+  "robot_model": "go2",
+  "cell_voltages_mv": [3912, 3915, 3910, 3914, 3911, 3916, 3913, 3912],
+  "soc_pct": 64.0,
+  "soh_pct": 95.5,
+  "cycle_count": 48,
+  "temperatures_c": [27.4, 28.1],
+  "fault_flags": []
+}

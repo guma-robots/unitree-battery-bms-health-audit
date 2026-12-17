@@ -1,0 +1,9 @@
+{
+  "robot_model": "r1",
+  "cell_voltages_mv": [3742, 3745, 3743, 3744, 3741, 3746, 3743, 3742, 3744, 3745, 3743, 3742, 3744],
+  "soc_pct": 26.5,
+  "soh_pct": 97.2,
+  "cycle_count": 12,
+  "temperatures_c": [24.0, 24.8],
+  "fault_flags": []
+}

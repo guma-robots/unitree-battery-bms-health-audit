@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-battery-bms-health-audit"
+version = "1.0.0"
+description = "Zero-dependency offline BMS cell-imbalance, charge-cycle, SOH, and UN38.3 air-freight auditor for Unitree Go2, G1, R1, B2 & As2 battery packs."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "GUMA Robots Engineering", email = "opensource@lllrobots.com"},
+]
+keywords = [
+  "unitree",
+  "unitree-g1",
+  "unitree-go2",
+  "unitree-r1",
+  "unitree-b2",
+  "bms",
+  "battery-health",
+  "un38-3",
+  "used-robot-inspection",
+  "robotics",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+
+[project.scripts]
+unitree-bms-audit = "unitree_bms_audit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/guma-robots/unitree-battery-bms-health-audit"
+Documentation = "https://guma-robots.github.io/docs/unitree-r1-g1-bms-un38-3-air-freight/"
+InspectionGuide = "https://robotandpet.com/en/guides/48-point-video-inspection.html"
+
+[tool.setuptools.packages.find]
+where = ["src"]
